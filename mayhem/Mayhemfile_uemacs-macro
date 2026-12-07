@@ -1,0 +1,11 @@
+project: savantenvs/uemacs
+target: uemacs-macro
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/uemacs-macro/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/em-fuzz macro @@
+    afl: true
+    timeout: 5

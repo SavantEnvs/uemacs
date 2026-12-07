@@ -1,0 +1,4 @@
+insert-string "100%s deep %d %n"
+write-message "50%s"
+set $curline @"Line%s: "
+set $pagelen 200

@@ -1,0 +1,11 @@
+project: savantenvs/uemacs
+target: uemacs-file
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/uemacs-file/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/em-fuzz file @@
+    afl: true
+    timeout: 5

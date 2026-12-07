@@ -1,0 +1,76 @@
+=>                      uEmacs/PK 4.0 HELP INDEX
+.. The very basics
+.. Cursor movement
+.. File commands
+.. Miscellaneous character commands
+.. Mode commands
+.. Keys and commands
+.. Deleting and inserting
+.. Formatting
+.. Window commands
+.. Buffer commands
+.. Searching and replacing
+.. Accessing the operating system
+.. Macro commands
+.. Miscellaneous
+.. Functions
+.. System variables
+.. File name completion
+-------------------------------------------------------------------------------
+=>                      THE VERY BASICS
+Notations: ^X means <Ctrl> and X. The <Meta> key is <Esc> on most systems.
+Exiting:   ^G aborts almost any operation. ^X ^C will get you out of uEmacs.
+
+A BUFFER is a named area containing a FILE being edited. Many buffers may
+be active at once. Many WINDOWS may be active at once on the screen. All
+windows may show different parts of the same buffer, or each may display a
+different one.
+-------------------------------------------------------------------------------
+=>                      CURSOR MOVEMENT
+Backward character ....      ^B         Forward character .....      ^F
+Previous word ......... Meta  B         Next word ............. Meta  F
+Beginning of line .....      ^A         End of line ...........      ^E
+Previous line .........      ^P         Next line .............      ^N
+Previous paragraph .... Meta  P         Next paragraph ........ Meta  N
+Previous page .........      ^Z         Next page .............      ^V
+Beginning of file ..... Meta  <         End of file ........... Meta  >
+-------------------------------------------------------------------------------
+=>                      FILE COMMANDS
+Find file .............   ^X ^F         Quick exit ............ Meta  Z
+View file .............   ^X ^V         Exit emacs ............   ^X ^C
+Insert file ...........   ^X ^I
+Change file name ......   ^X  N         Filter buffer .........   ^X  #
+Save file .............   ^X ^D
+Read file .............   ^X ^R
+Write file ............   ^X ^W         Execute file .......... not bound  
+-------------------------------------------------------------------------------
+=>                      MISCELLANEOUS CHARACTER COMMANDS
+Newline ...............      ^M         Transpose characters ..      ^T
+Newline and indent ....      ^J         Trim line .............   ^X ^T
+Open line .............      ^O
+Handle tab ............      ^I         Quote character .......   ^X  Q
+Insert space ..........      ^C
+Goto line ............. Meta  G         Abort command .........      ^G
+Goto matching fence ... Meta ^F
+-------------------------------------------------------------------------------
+=>                      MODE COMMANDS
+Add mode ..............   ^X  M         Add global mode	....... Meta  M
+Delete mode ...........   ^X ^M         Delete global mode .... Meta ^M
+OVER   :: Overwrite, don't insert       MAGIC  :: Match patterns in search
+WRAP   :: Automatic carriage return     ^ $  Beginning and end of line
+VIEW   :: View only, don't change       .    Any character   \c   Character c
+CMODE  :: C program indenting           c*   Any number of character c
+EXACT  :: Match case in search          [ ]  Character class
+-------------------------------------------------------------------------------
+=>                      KEYS AND COMMANDS
+Bind to key ........... Meta  K         Help .................. Meta  ?
+Unbind key ............ Meta ^K         Apropos ............... Meta  A
+Describe key ..........   ^X  ?         Abort command .........      ^G
+Describe bindings ..... not bound      
+Meta prefix ...........      Esc    ::  Although meta-prefix can be bound to
+Cntlx prefix ..........      ^X     ::  some other key, no other command can
+Execute named command . Meta  X     ::  be bound to Esc.
+-------------------------------------------------------------------------------
+=>                      DELETING AND INSERTING
+Delete previous character    ^H         Delete next character .      ^D
+Delete previous word .. 

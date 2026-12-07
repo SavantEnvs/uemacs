@@ -1,0 +1,25 @@
+set %i 0
+!while &les %i 4
+	insert-string &cat %i "-"
+	set %i &add %i 1
+!endwhile
+insert-string &upp &mid "abcdef" 2 3
+set $curline 1
+set $curcol 2
+write-message &cat "line " $curline
+beginning-of-file
+replace-string "-" "+"
+search-forward "+"
+!if &seq $search "+"
+	insert-string &ind "%i"
+!else
+	!goto done
+!endif
+*done
+store-procedure foo
+	insert-string "proc"
+!endm
+run foo
+bind-to-key beginning-of-line ^A
+set $fillcol 30
+fill-paragraph

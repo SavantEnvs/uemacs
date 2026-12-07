@@ -1,0 +1,11 @@
+project: savantenvs/uemacs
+target: uemacs-keys
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/uemacs-keys/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/em-fuzz keys @@
+    afl: true
+    timeout: 5
